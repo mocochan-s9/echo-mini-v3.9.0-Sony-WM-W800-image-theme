@@ -1,0 +1,39 @@
+echo mini v4.0.0 minimum tape animation
+before v3.6.0 index name to v4.0.0 index name
+
+v3.6.0						v4.0.0 above
+common
+Z_POWERON*_(0,0)			IMG_0002_320x170 to 0038
+CKEY*_(*,*)					IMG_0052_42x56   to 0061
+BKTIMEX_(0,0)				IMG_0066_320x170
+														/*		 offset	prefix */
+USB_BACKGROUND_(0,0)		IMG_0068_320x170			/* white  0000         */
+BUSB_BACKGROUND_(0,0)		IMG_0381_320x170			/* black  0313  B      */
+C_USB_BACKGROUND_(0,0)		IMG_0694_320x170			/* pink   0626  C_     */
+D_USB_BACKGROUND_(0,0)		IMG_1007_320x170			/* gold   0939  D_     */
+E_USB_BACKGROUND_(0,0)		IMG_1320_320x170			/* blue   1252  E_     */
+
+USB_BACKGROUND_(0,0)		IMG_0068_320x170
+MAINMENUPAGE*_(0,0)			IMG_0069_320x170 to 0073
+MUSIC_BACKGROUND_(0,0)		IMG_0079_320x170
+MUSIC_BOTTOM_(0,180)		IMG_0080_260x17
+BROWSER_BACKGROUND_(0,0)	IMG_0122_320x170			/* Ypos Ysize */
+RECORDER_RECORDING*_(*,7*)	IMG_0201_320x60  to 0212	/*   55  60 */
+														/* B 55  60 */
+														/* C 53  65 */
+														/* D 53  65 */
+														/* E 54  62 */
+SM_COM_VOLUME_000_(0,0)		IMG_0213_320x170
+SM_COM_VOLUME_00*_(0,0)		IMG_0214_320x59  to 0218	/*   56  59 */
+														/* B 56  59 */
+														/* C 55  60 */
+														/* D 56  59 */
+														/* E 54  63 */
+SM_COM_VOLUME_008_(0,0)		IMG_0221_99x16
+SETMENU_USEREQSETTING_(0,0)	IMG_0356_320x170
+USB_DAC_(0,0)				IMG_0367_320x170
+USB_DATA_(0,0)				IMG_0368_320x170
+USB_DACSHOW*_(0,0)			IMG_0369_320x62  to 0373	/*   54  62 */
+USB_PLAYER_(0,0)			IMG_0374_320x170
+USB_PLAYER*_(0,0)			IMG_0375_320x62  to 0379	/*   54  62 */
+														/* D 54  63 */
